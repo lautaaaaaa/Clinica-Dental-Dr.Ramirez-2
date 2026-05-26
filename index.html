@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Dental Dr. Ramón A. Ramírez Otero — Bayamón, Puerto Rico</title>
+  <meta name="description" content="Clínica Dental Dr. Ramón A. Ramírez Otero, DMD. Odontología general y pediátrica en Bayamón, Puerto Rico. Más de 15 años de trayectoria. Acepta Medicaid. Llama: (787) 269-8822." />
+  <meta name="keywords" content="dentista Bayamón, dentista Puerto Rico, clínica dental, odontología pediátrica, Medicaid dental" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Clínica Dental Dr. Ramón A. Ramírez Otero" />
+  <meta property="og:description" content="Tu sonrisa merece el mejor cuidado. Odontología general y pediátrica en Bayamón, Puerto Rico." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=20260526" />
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Menú principal">
+    <div class="nav__inner">
+
+      <a href="#inicio" class="nav__logo" aria-label="Clínica Dental Dr. Ramírez — Inicio">
+        <span class="nav__logo-name">Dr. Ramírez Otero</span>
+        <span class="nav__logo-tag">Clínica Dental · Bayamón, PR</span>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#servicios" class="nav__link">Servicios</a></li>
+        <li><a href="#doctor"    class="nav__link">El Doctor</a></li>
+        <li><a href="#resenas"   class="nav__link">Reseñas</a></li>
+        <li><a href="#contacto"  class="nav__link">Contacto</a></li>
+      </ul>
+
+      <a href="#agendar" class="nav__cta">
+        📅 Reservar cita
+      </a>
+
+      <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="nav__mobile" aria-label="Menú móvil">
+      <a href="#servicios">Servicios</a>
+      <a href="#doctor">El Doctor</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#agendar">Agendar cita</a>
+      <a href="#contacto">Contacto</a>
+      <a href="tel:+17872698822" class="nav__cta">📞 (787) 269-8822</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════ -->
+  <section class="hero" id="inicio" aria-label="Portada">
+
+    <!-- Background image — REPLACE with real clinic photo -->
+    <div class="hero__bg">
+      <!-- 📸 TODO: Replace with actual clinic interior photo -->
+      <img src="assets/img/hero.jpg"
+           alt="Clínica Dental Dr. Ramón A. Ramírez Otero — interior moderno"
+           fetchpriority="high"
+           loading="eager" />
+    </div>
+
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__mesh" aria-hidden="true"></div>
+    <div class="hero__grain" aria-hidden="true"></div>
+
+    <div class="hero__content">
+
+      <div class="hero__kicker">
+        <span class="hero__dot" aria-hidden="true"></span>
+        <span class="kicker kicker--light">Bayamón, Puerto Rico · Desde hace más de 15 años</span>
+      </div>
+
+      <h1 class="hero__title">
+        Tu sonrisa merece<br>
+        <em>el mejor cuidado.</em>
+      </h1>
+
+      <p class="hero__sub">
+        Clínica Dental Dr. Ramón A. Ramírez Otero, DMD — Odontología general
+        y pediátrica para toda la familia. Cálido, profesional y de confianza.
+      </p>
+
+      <div class="hero__rating" aria-label="Calificación: 4.9 estrellas en Google Maps">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span>4.9 en Google Maps · <a href="https://maps.app.goo.gl/ZAQT39XFA5yT1WgTA" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">Ver reseñas</a></span>
+      </div>
+
+      <div class="hero__actions">
+        <a href="#agendar" class="btn btn--primary">📅 Reservar cita</a>
+        <a href="tel:+17872698822" class="btn btn--ghost">📞 (787) 269-8822</a>
+      </div>
+
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Descubrir</span>
+      <span class="hero__scroll-line"></span>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       STATS
+  ══════════════════════════════════════════════════ -->
+  <section class="stats" aria-label="Números que nos respaldan">
+    <div class="container">
+      <div class="stats__grid">
+
+        <div class="stats__item reveal">
+          <span class="stats__value" data-count-to="15" data-suffix="+" aria-label="Más de 15 años">15+</span>
+          <span class="stats__label">Años de trayectoria en Bayamón</span>
+        </div>
+
+        <div class="stats__item reveal reveal--delay-2">
+          <span class="stats__value" data-count-to="98" data-suffix="%" aria-label="98 por ciento">98%</span>
+          <span class="stats__label">Pacientes que nos recomiendan</span>
+        </div>
+
+        <div class="stats__item reveal reveal--delay-4">
+          <span class="stats__value" data-count-to="4.9" data-suffix=" ★" aria-label="4.9 estrellas">4.9 ★</span>
+          <span class="stats__label">Calificación en Google Reviews</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       SERVICES
+  ══════════════════════════════════════════════════ -->
+  <section class="section" id="servicios" aria-label="Nuestros servicios">
+    <div class="container">
+
+      <div class="section-header section-header--centered reveal">
+        <p class="kicker">Lo que ofrecemos</p>
+        <h2>Servicios dentales para<br>toda la familia</h2>
+        <p>Del chequeo de rutina a la restauración completa —
+          el Dr. Ramírez cuida de tu sonrisa en cada etapa de la vida.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card reveal reveal--delay-1">
+          <div class="service-card__icon" aria-hidden="true">🦷</div>
+          <h3>Odontología General</h3>
+          <p>Diagnóstico y tratamiento integral para toda la familia, desde la primera visita.</p>
+        </article>
+
+        <article class="service-card reveal reveal--delay-2">
+          <div class="service-card__icon" aria-hidden="true">✨</div>
+          <h3>Higiene Dental</h3>
+          <p>Limpiezas profesionales y educación preventiva para mantener tu sonrisa saludable.</p>
+        </article>
+
+        <article class="service-card reveal reveal--delay-3">
+          <div class="service-card__icon" aria-hidden="true">🧒</div>
+          <h3>Odontopediatría</h3>
+          <p>Atención especializada y gentil para que los niños amen ir al dentista.</p>
+        </article>
+
+        <article class="service-card reveal reveal--delay-1">
+          <div class="service-card__icon" aria-hidden="true">🔧</div>
+          <h3>Restauraciones</h3>
+          <p>Empastes, coronas y tratamientos que devuelven la función y estética a tus dientes.</p>
+        </article>
+
+        <article class="service-card reveal reveal--delay-2">
+          <div class="service-card__icon" aria-hidden="true">🩺</div>
+          <h3>Extracciones</h3>
+          <p>Procedimientos seguros y cómodos, realizados con la mayor delicadeza posible.</p>
+        </article>
+
+        <article class="service-card reveal reveal--delay-3">
+          <div class="service-card__icon" aria-hidden="true">💳</div>
+          <h3>Acepta Medicaid</h3>
+          <p>Facilitamos el acceso al cuidado dental para toda la comunidad. Consulta por elegibilidad.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       ABOUT / DOCTOR
+  ══════════════════════════════════════════════════ -->
+  <section class="section about" id="doctor" aria-label="Sobre el doctor">
+    <div class="container">
+      <div class="about__grid">
+
+        <!-- Image column -->
+        <div class="about__image reveal">
+          <!-- 📸 TODO: Replace with actual photo of Dr. Ramírez -->
+          <img src="assets/img/doctor.jpg"
+               alt="Dr. Ramón A. Ramírez Otero, DMD — dentista en Bayamón Puerto Rico"
+               loading="lazy" />
+          <div class="about__badge">
+            <span class="about__badge-icon" aria-hidden="true">🎓</span>
+            <div class="about__badge-text">
+              <strong>Dr. Ramón A. Ramírez Otero, DMD</strong>
+              Doctor en Medicina Dental · Más de 15 años de experiencia
+            </div>
+          </div>
+        </div>
+
+        <!-- Content column -->
+        <div class="about__content reveal reveal--delay-2">
+          <p class="kicker">Conócenos</p>
+          <h2>Un doctor que cuida como si fueran de su familia.</h2>
+
+          <p class="about__bio">
+            El Dr. Ramón A. Ramírez Otero lleva más de 15 años atendiendo a familias completas en
+            Bayamón, Puerto Rico. Su filosofía es simple: tratar a cada paciente con la misma
+            dedicación y calidez con que trataría a un ser querido.
+          </p>
+
+          <p class="about__bio">
+            Sus pacientes no sólo lo visitan año tras año — traen a sus hijos, a sus padres, a sus
+            vecinos. Esa lealtad refleja algo que no se fabrica: una relación genuina de confianza
+            construida consulta a consulta, sonrisa a sonrisa.
+          </p>
+
+          <div class="about__tags" aria-label="Reconocido por">
+            <span class="about__tag">Profesionalismo</span>
+            <span class="about__tag">Trato cálido</span>
+            <span class="about__tag">Puntualidad</span>
+            <span class="about__tag">Clínica impecable</span>
+            <span class="about__tag">Atención pediátrica</span>
+            <span class="about__tag">Equipo capacitado</span>
+          </div>
+
+          <a href="tel:+17872698822" class="btn btn--primary">📞 Llámanos hoy</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       PEDIATRIC FEATURE
+  ══════════════════════════════════════════════════ -->
+  <section class="section pediatric" aria-label="Atención pediátrica">
+    <div class="container">
+      <div class="pediatric__grid">
+
+        <!-- Content first on desktop -->
+        <div class="pediatric__content reveal">
+          <p class="kicker">Para los más pequeños</p>
+          <h2>Los niños también merecen <em class="serif" style="font-style:italic">una sonrisa perfecta.</em></h2>
+
+          <p>
+            El Dr. Ramírez crea un ambiente seguro, divertido y sin miedo para los niños.
+            Familias enteras se atienden con él porque saben que sus hijos están en las mejores manos.
+          </p>
+
+          <ul class="pediatric__perks" aria-label="Por qué los padres nos eligen">
+            <li class="pediatric__perk">
+              <span class="perk__icon" aria-hidden="true">✓</span>
+              <span><strong>Sin miedo al dentista</strong> — abordaje gentil y paciente con cada niño.</span>
+            </li>
+            <li class="pediatric__perk">
+              <span class="perk__icon" aria-hidden="true">✓</span>
+              <span><strong>Toda la familia en un solo lugar</strong> — papás, niños y abuelos atendidos.</span>
+            </li>
+            <li class="pediatric__perk">
+              <span class="perk__icon" aria-hidden="true">✓</span>
+              <span><strong>Preventivo desde pequeños</strong> — formamos hábitos que duran toda la vida.</span>
+            </li>
+            <li class="pediatric__perk">
+              <span class="perk__icon" aria-hidden="true">✓</span>
+              <span><strong>Acepta Medicaid</strong> — la salud dental no debe ser un lujo.</span>
+            </li>
+          </ul>
+
+          <a href="#agendar" class="btn btn--outline">Agendar cita para mi hijo →</a>
+        </div>
+
+        <!-- Image -->
+        <div class="pediatric__image reveal reveal--delay-3">
+          <!-- 📸 TODO: Replace with real photo of child dental treatment -->
+          <img src="assets/img/child.jpg"
+               alt="Niño siendo atendido por el dentista — Clínica Dental Dr. Ramírez"
+               loading="lazy" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       TESTIMONIALS (Google Reviews style)
+  ══════════════════════════════════════════════════ -->
+  <section class="section section--dark testimonials" id="resenas" aria-label="Reseñas de pacientes">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <p class="kicker" style="color:rgba(235,243,251,0.55)">Lo que dicen nuestros pacientes</p>
+        <h2>Ellos son la razón por la que hacemos lo que hacemos.</h2>
+        <p>Reseñas reales de pacientes en Google Maps.</p>
+      </div>
+
+      <!-- Google badge -->
+      <div class="testimonials__google reveal">
+        <div class="testimonials__google-badge">
+          <div class="google-g" aria-hidden="true"></div>
+          <span>4.9 · Google Maps · 48+ check-ins en Facebook</span>
+        </div>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <!-- Review 1 -->
+        <article class="review-card reveal reveal--delay-1" aria-label="Reseña de María G.">
+          <div class="review-card__header">
+            <div class="review-card__avatar" style="background:#4A90D9;" aria-hidden="true">MG</div>
+            <div class="review-card__info">
+              <div class="review-card__name">María G.</div>
+              <div class="review-card__date">hace 2 meses</div>
+            </div>
+            <!-- Google G mini logo -->
+            <div class="review-card__google" aria-label="Reseña de Google" title="Reseña de Google">
+              <span class="g-dot" style="background:#4285f4" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#ea4335" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#fbbc04" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#34a853" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">
+            "Excelente servicio desde que entras hasta que sales. Empatía,
+            amabilidad y compromiso con los pacientes."
+          </p>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="review-card reveal reveal--delay-2" aria-label="Reseña de Carlos R.">
+          <div class="review-card__header">
+            <div class="review-card__avatar" style="background:#27AE60;" aria-hidden="true">CR</div>
+            <div class="review-card__info">
+              <div class="review-card__name">Carlos R.</div>
+              <div class="review-card__date">hace 4 meses</div>
+            </div>
+            <div class="review-card__google" aria-label="Reseña de Google" title="Reseña de Google">
+              <span class="g-dot" style="background:#4285f4" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#ea4335" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#fbbc04" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#34a853" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">
+            "Llevo alrededor de 15 años atendiéndome con el Dr. Ramírez y no
+            tengo queja alguna. Toda mi familia se atiende en su clínica."
+          </p>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="review-card reveal reveal--delay-3" aria-label="Reseña de Ana L.">
+          <div class="review-card__header">
+            <div class="review-card__avatar" style="background:#E74C3C;" aria-hidden="true">AL</div>
+            <div class="review-card__info">
+              <div class="review-card__name">Ana L.</div>
+              <div class="review-card__date">hace 6 meses</div>
+            </div>
+            <div class="review-card__google" aria-label="Reseña de Google" title="Reseña de Google">
+              <span class="g-dot" style="background:#4285f4" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#ea4335" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#fbbc04" aria-hidden="true"></span>
+              <span class="g-dot" style="background:#34a853" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="review-card__stars" aria-label="5 estrellas">★★★★★</div>
+          <p class="review-card__text">
+            "Muy buena experiencia, amabilidad, servicio, limpieza y credibilidad.
+            Profesionalismo del médico y el personal."
+          </p>
+        </article>
+
+      </div>
+
+      <div class="testimonials__cta reveal">
+        <a href="https://maps.app.goo.gl/ZAQT39XFA5yT1WgTA"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn--ghost">Ver todas las reseñas en Google →</a>
+        <p>+ 48 check-ins en Facebook · 751 seguidores</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       BEFORE / AFTER
+  ══════════════════════════════════════════════════ -->
+  <section class="section before-after" aria-label="Antes y después">
+    <div class="container">
+      <div class="ba-wrapper">
+
+        <!-- Content -->
+        <div class="ba-content reveal">
+          <p class="kicker">Transformaciones reales</p>
+          <h2>Antes y después.<br><em class="serif" style="font-style:italic">La diferencia que marca un buen dentista.</em></h2>
+          <p>
+            Un tratamiento dental profesional no sólo mejora tu salud bucal —
+            transforma tu confianza, tu sonrisa y la manera en que te presentas al mundo.
+          </p>
+          <p>
+            El Dr. Ramírez combina técnica precisa con un ojo para el detalle
+            estético que hace que cada resultado sea exactamente lo que el paciente soñó.
+          </p>
+          <a href="#agendar" class="btn btn--primary">Empezar mi transformación</a>
+          <p class="ba-disclaimer">
+            * Imágenes de referencia de stock. Las fotos reales de pacientes del Dr. Ramírez
+            se mostrarán en la versión final del sitio con su consentimiento.
+          </p>
+        </div>
+
+        <!-- Slider -->
+        <div class="reveal reveal--delay-3">
+          <div class="ba-container" role="img" aria-label="Comparación antes y después de tratamiento dental">
+
+            <!-- Before image (background) -->
+            <!-- 📸 TODO: Replace with real before photo from client -->
+            <img class="ba-img"
+                 src="assets/img/before.jpg"
+                 alt="Antes del tratamiento dental"
+                 loading="lazy" />
+
+            <!-- After image (clipped overlay) -->
+            <div class="ba-after-overlay">
+              <!-- 📸 TODO: Replace with real after photo from client -->
+              <img class="ba-img"
+                   src="assets/img/after.jpg"
+                   alt="Después del tratamiento dental"
+                   loading="lazy" />
+            </div>
+
+            <!-- Labels -->
+            <span class="ba-label ba-label--before" aria-hidden="true">Antes</span>
+            <span class="ba-label ba-label--after" aria-hidden="true">Después</span>
+
+            <!-- Handle -->
+            <div class="ba-handle" aria-hidden="true">
+              <div class="ba-handle-btn">⟺</div>
+            </div>
+
+          </div>
+          <p style="font-size:0.78rem;color:var(--ink-faint);text-align:center;margin-top:0.75rem;">
+            ← Arrastra para comparar →
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       BOOKING
+  ══════════════════════════════════════════════════ -->
+  <section class="section booking" id="agendar" aria-label="Agendar cita">
+    <div class="container">
+      <div class="booking__grid">
+
+        <!-- Content -->
+        <div class="booking__content reveal">
+          <p class="kicker">Agenda tu visita</p>
+          <h2>Reserva tu cita hoy.</h2>
+          <p>
+            Reservar con el Dr. Ramírez es fácil y sin complicaciones.
+            Elige el día que más te convenga o llámanos directamente.
+          </p>
+
+          <div class="booking__options">
+
+            <a href="tel:+17872698822" class="booking__option">
+              <span class="booking__option-icon" aria-hidden="true">📞</span>
+              <div class="booking__option-text">
+                <strong>(787) 269-8822</strong>
+                <span>Llama y agenda en minutos · Lun–Vie 8am–5pm</span>
+              </div>
+            </a>
+
+            <a href="tel:+17877804726" class="booking__option">
+              <span class="booking__option-icon" aria-hidden="true">📱</span>
+              <div class="booking__option-text">
+                <strong>(787) 780-4726</strong>
+                <span>Línea alternativa · Sáb 9am–12pm</span>
+              </div>
+            </a>
+
+            <a href="https://wa.me/17872698822" target="_blank" rel="noopener noreferrer" class="booking__option">
+              <span class="booking__option-icon" aria-hidden="true">💬</span>
+              <div class="booking__option-text">
+                <strong>WhatsApp</strong>
+                <span>Escríbenos directamente para coordinar</span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Calendar -->
+        <div class="reveal reveal--delay-2">
+          <div class="booking__cal" role="region" aria-label="Calendario de disponibilidad — Junio 2026">
+
+            <div class="cal__header">
+              <button class="cal__nav" aria-label="Mes anterior" onclick="void(0)">‹</button>
+              <span class="cal__month">Junio 2026</span>
+              <button class="cal__nav" aria-label="Mes siguiente" onclick="void(0)">›</button>
+            </div>
+
+            <div class="cal__weekdays" aria-hidden="true">
+              <span class="cal__wd">Do</span>
+              <span class="cal__wd">Lu</span>
+              <span class="cal__wd">Ma</span>
+              <span class="cal__wd">Mi</span>
+              <span class="cal__wd">Ju</span>
+              <span class="cal__wd">Vi</span>
+              <span class="cal__wd">Sá</span>
+            </div>
+
+            <div class="cal__days" role="grid" aria-label="Días del mes">
+              <!-- Week 1: starts Monday June 1 -->
+              <span class="cal__day cal__day--empty" role="gridcell" aria-hidden="true"></span>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="1 de junio, no disponible">1</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="2 de junio, disponible">2</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="3 de junio, no disponible">3</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="4 de junio, disponible">4</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="5 de junio, no disponible">5</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="6 de junio, disponible, media jornada">6</button>
+
+              <!-- Week 2 -->
+              <button class="cal__day cal__day--closed"    role="gridcell" aria-label="7 de junio, cerrado">7</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="8 de junio, no disponible">8</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="9 de junio, disponible">9</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="10 de junio, no disponible">10</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="11 de junio, disponible">11</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="12 de junio, disponible">12</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="13 de junio, no disponible">13</button>
+
+              <!-- Week 3 -->
+              <button class="cal__day cal__day--closed"    role="gridcell" aria-label="14 de junio, cerrado">14</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="15 de junio, no disponible">15</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="16 de junio, disponible">16</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="17 de junio, no disponible">17</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="18 de junio, no disponible">18</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="19 de junio, disponible">19</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="20 de junio, no disponible">20</button>
+
+              <!-- Week 4 -->
+              <button class="cal__day cal__day--closed"    role="gridcell" aria-label="21 de junio, cerrado">21</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="22 de junio, no disponible">22</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="23 de junio, disponible">23</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="24 de junio, disponible">24</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="25 de junio, no disponible">25</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="26 de junio, disponible">26</button>
+              <button class="cal__day cal__day--booked"    role="gridcell" aria-label="27 de junio, no disponible">27</button>
+
+              <!-- Week 5 -->
+              <button class="cal__day cal__day--closed"    role="gridcell" aria-label="28 de junio, cerrado">28</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="29 de junio, disponible">29</button>
+              <button class="cal__day cal__day--available" role="gridcell" aria-label="30 de junio, disponible">30</button>
+              <span class="cal__day cal__day--empty" role="gridcell" aria-hidden="true"></span>
+              <span class="cal__day cal__day--empty" role="gridcell" aria-hidden="true"></span>
+              <span class="cal__day cal__day--empty" role="gridcell" aria-hidden="true"></span>
+              <span class="cal__day cal__day--empty" role="gridcell" aria-hidden="true"></span>
+            </div>
+
+            <!-- Legend -->
+            <div style="display:flex;gap:1.5rem;margin-top:1rem;font-size:0.75rem;color:var(--ink-mute);">
+              <span style="display:flex;align-items:center;gap:0.4rem;">
+                <span style="width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block;"></span>
+                Disponible
+              </span>
+              <span style="display:flex;align-items:center;gap:0.4rem;">
+                <span style="width:8px;height:8px;border-radius:50%;background:var(--red);opacity:0.5;display:inline-block;"></span>
+                Ocupado
+              </span>
+              <span style="display:flex;align-items:center;gap:0.4rem;">
+                <span style="width:8px;height:8px;border-radius:50%;background:var(--ink-faint);display:inline-block;"></span>
+                Cerrado
+              </span>
+            </div>
+
+            <div class="cal__cta">
+              <button class="btn btn--primary" style="width:100%;" data-book aria-label="Reservar turno — sistema próximamente disponible">
+                📅 Reservar turno
+              </button>
+              <p>Sistema de citas en línea próximamente</p>
+            </div>
+
+            <div class="cal__notice">
+              <span aria-hidden="true">💡</span>
+              <span>Por ahora llámanos: <strong>(787) 269-8822</strong> y agendamos en minutos.</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       CONTACT / MAP
+  ══════════════════════════════════════════════════ -->
+  <section class="section section--dark contact" id="contacto" aria-label="Contacto y ubicación">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <p class="kicker">Cómo llegar</p>
+        <h2>Estamos en Bayamón,<br>esperándote.</h2>
+      </div>
+
+      <div class="contact__grid">
+
+        <!-- Info -->
+        <div class="contact__info reveal">
+
+          <div class="contact__group">
+            <h3>Dirección</h3>
+            <div class="contact__item">
+              <span class="contact__item-icon" aria-hidden="true">📍</span>
+              <address style="font-style:normal;">
+                1 Av. Gilberto Concepción de Gracia<br>
+                Urb. Sierra Bayamón<br>
+                Bayamón, Puerto Rico 00961
+              </address>
+            </div>
+          </div>
+
+          <div class="contact__group">
+            <h3>Teléfono</h3>
+            <div class="contact__item">
+              <span class="contact__item-icon" aria-hidden="true">📞</span>
+              <div>
+                <a href="tel:+17872698822">(787) 269-8822</a><br>
+                <a href="tel:+17877804726">(787) 780-4726</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__group">
+            <h3>Horario de atención</h3>
+            <table class="hours-table">
+              <tbody>
+                <tr>
+                  <td class="day-cell">Lunes – Viernes</td>
+                  <td class="time-cell">8:00 AM – 5:00 PM</td>
+                </tr>
+                <tr>
+                  <td class="day-cell">Sábado</td>
+                  <td class="time-cell">9:00 AM – 12:00 PM</td>
+                </tr>
+                <tr>
+                  <td class="day-cell">Domingo</td>
+                  <td class="time-cell closed-cell">Cerrado</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="contact__group">
+            <h3>Redes sociales</h3>
+            <div class="contact__item">
+              <span class="contact__item-icon" aria-hidden="true">👍</span>
+              <a href="https://www.facebook.com/profile.php?id=100063784456569"
+                 target="_blank" rel="noopener noreferrer">
+                Facebook · 751 seguidores
+              </a>
+            </div>
+            <div class="contact__item">
+              <span class="contact__item-icon" aria-hidden="true">🗺️</span>
+              <a href="https://maps.app.goo.gl/ZAQT39XFA5yT1WgTA"
+                 target="_blank" rel="noopener noreferrer">
+                Google Maps · Ver reseñas
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Map -->
+        <div class="contact__map reveal reveal--delay-3">
+          <!--
+            📍 MAPA REAL — Embed de Google Maps para:
+            1 Av. Gilberto Concepción de Gracia, Bayamón, PR 00961
+            Para la versión final, reemplazar src con embed URL obtenida desde:
+            Google Maps → Compartir → Incorporar mapa
+          -->
+          <!--
+            📍 MAPA: En producción (Vercel) el iframe de Google Maps carga perfecto.
+            En preview local se reemplaza por este placeholder para evitar bloqueos.
+            Para activar el mapa real, descomentar el iframe de abajo y comentar el div.
+          -->
+          <a href="https://maps.app.goo.gl/ZAQT39XFA5yT1WgTA" target="_blank" rel="noopener noreferrer"
+             style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:linear-gradient(135deg,#1a2b3c 0%,#2d4055 100%);text-decoration:none;flex-direction:column;gap:1rem;">
+            <span style="font-size:3rem;">📍</span>
+            <span style="color:#F4EFE6;font-size:1.1rem;font-weight:600;text-align:center;padding:0 2rem;">1 Av. Gilberto Concepción de Gracia<br>Bayamón, Puerto Rico 00961</span>
+            <span style="color:rgba(235,243,251,0.6);font-size:0.85rem;">Click para ver en Google Maps →</span>
+          </a>
+          <!--
+          <iframe
+            title="Ubicación de la Clínica Dental Dr. Ramírez en Bayamón, Puerto Rico"
+            src="https://maps.google.com/maps?q=1+Av+Gilberto+Concepcion+de+Gracia,+Bayamon,+Puerto+Rico+00961&t=m&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%" loading="lazy" allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups">
+          </iframe>
+          -->
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div class="footer__top">
+          <div>
+            <div class="footer__brand">
+              Clínica Dental Dr. Ramón A. Ramírez Otero
+              <span>DMD · Odontología General y Pediátrica · Bayamón, PR</span>
+            </div>
+          </div>
+
+          <nav class="footer__links" aria-label="Navegación del pie de página">
+            <a href="#servicios">Servicios</a>
+            <a href="#doctor">El Doctor</a>
+            <a href="#resenas">Reseñas</a>
+            <a href="#agendar">Agendar cita</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© 2026 Clínica Dental Dr. Ramón A. Ramírez Otero. Todos los derechos reservados.</span>
+          <span>
+            <a href="tel:+17872698822">(787) 269-8822</a> ·
+            <a href="https://maps.app.goo.gl/ZAQT39XFA5yT1WgTA" target="_blank" rel="noopener noreferrer">Ver en Google Maps</a>
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════
+       WHATSAPP FLOATING BUTTON
+       Este enlace SÍ funciona en la demo real
+  ══════════════════════════════════════════════════ -->
+  <div class="whatsapp-fab" role="complementary" aria-label="Contactar por WhatsApp">
+    <span class="whatsapp-fab__tooltip" aria-hidden="true">Escríbenos por WhatsApp</span>
+    <a href="https://wa.me/17872698822"
+       class="whatsapp-fab__btn"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chatear por WhatsApp con la clínica dental — (787) 269-8822">
+      💬
+    </a>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SCRIPTS — IIFE pattern, classic defer, no ES modules
+  ══════════════════════════════════════════════════ -->
+  <script defer src="lib/gsap.min.js"></script>
+  <script defer src="lib/manifest.js?v=20260526"></script>
+  <script defer src="main.js?v=20260526"></script>
+
+</body>
+</html>

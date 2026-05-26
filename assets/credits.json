@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "KINO Architects - Pony Pediatric Dental Clinic - Photo 11 (Photography by Keisuke Miyamoto).jpg",
+    "creator": "準建築人手札網站 Forgemind ArchiMedia",
+    "creator_url": "https://www.flickr.com/photos/44343967@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/44343967@N00/11509137833",
+    "source": "flickr"
+  },
+  "doctor": {
+    "src": "assets/img/doctor.jpg",
+    "title": "Dr. Anand Rai - Dentist In Bilaspur (Rai Dental Clinic)",
+    "creator": "Benaishwarya",
+    "creator_url": "https://commons.wikimedia.org/w/index.php?title=User:Benaishwarya&action=edit&redlink=1",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=175621828",
+    "source": "wikimedia"
+  },
+  "child": {
+    "src": "assets/img/child.jpg",
+    "title": "244-365",
+    "creator": "tracydekalb",
+    "creator_url": "https://www.flickr.com/photos/11540627@N03",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/11540627@N03/6157323459",
+    "source": "flickr"
+  },
+  "family": {
+    "src": "assets/img/family.jpg",
+    "title": "Cool Sun Glasses",
+    "creator": "pocketwiley",
+    "creator_url": "https://www.flickr.com/photos/7301623@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/7301623@N06/2910495143",
+    "source": "flickr"
+  },
+  "cleaning": {
+    "src": "assets/img/cleaning.jpg",
+    "title": "Chairs Arranged on Table - Credit to http://homedust.com/",
+    "creator": "Homedust",
+    "creator_url": "https://www.flickr.com/photos/159630537@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/159630537@N08/42722683842",
+    "source": "flickr"
+  },
+  "before": {
+    "src": "assets/img/before.jpg",
+    "title": "83006075PS627_India_Plac.JP",
+    "creator": "mahmoud99725",
+    "creator_url": "https://www.flickr.com/photos/121843045@N05",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/121843045@N05/13534409834",
+    "source": "flickr"
+  },
+  "after": {
+    "src": "assets/img/after.jpg",
+    "title": "Works Party at Villa Park - Oct 2005 - Some Days Are Better Than Others!",
+    "creator": "Gareth1953 All Right Now",
+    "creator_url": "https://www.flickr.com/photos/40837632@N05",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/40837632@N05/3988214358",
+    "source": "flickr"
+  }
+}
